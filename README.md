@@ -1,4 +1,4 @@
-# Streaming for Data Pipeline — Wahyudi
+# Streaming for Data Pipeline 
 
 Real-time pipeline: **Producer (Python/Kafka) → Kafka topic `transactions` → PySpark Structured Streaming → `transactions_valid` / `transactions_dlq`**
 
