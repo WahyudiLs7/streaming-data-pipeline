@@ -1,0 +1,6 @@
+.venv/
+.venv311/
+.venv313/
+checkpoints/
+__pycache__/
+*.pyc
